@@ -1,0 +1,2554 @@
+20250910-11:14:36: Session FIX.4.4:BROKER1->CLIENT19 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:14:36: Created session: FIX.4.4:BROKER1->CLIENT19
+20250910-11:14:46: Accepting session FIX.4.4:BROKER1->CLIENT19 from /192.168.0.42:52752
+20250910-11:14:46: Acceptor heartbeat set to 30 seconds
+20250910-11:14:46: Received logon
+20250910-11:14:46: Responding to Logon request
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:39: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:39: Resending message: 3
+20250910-11:15:39: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:40: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:40: Resending message: 3
+20250910-11:15:40: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:41: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:41: Resending message: 3
+20250910-11:15:41: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:42: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:42: Resending message: 3
+20250910-11:15:42: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:43: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:43: Resending message: 3
+20250910-11:15:43: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:44: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:44: Resending message: 3
+20250910-11:15:44: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:45: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:45: Resending message: 3
+20250910-11:15:45: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Resending message: 5
+20250910-11:15:46: Initiated logout request
+20250910-11:15:46: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:15:46: Resending message: 3
+20250910-11:15:46: Resending message: 4
+20250910-11:15:46: Resending message: 5
+20250910-11:15:46: Sent SequenceReset TO: 7
+20250910-11:15:46: Disconnecting: Socket (/192.168.0.42:52752): java.io.IOException: An established connection was aborted by the software in your host machine
+20250910-11:15:50: Session FIX.4.4:BROKER1->CLIENT19 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:15:50: Created session: FIX.4.4:BROKER1->CLIENT19
+20250910-11:16:02: Accepting session FIX.4.4:BROKER1->CLIENT19 from /192.168.0.42:52780
+20250910-11:16:02: Acceptor heartbeat set to 30 seconds
+20250910-11:16:02: Received logon
+20250910-11:16:02: Responding to Logon request
+20250910-11:16:02: MsgSeqNum too high, expecting 846 but received 847: 8=FIX.4.49=7235=A34=84749=CLIENT1952=20250910-11:16:02.76056=BROKER198=0108=3010=139
+20250910-11:16:02: Enqueued at pos 847: 8=FIX.4.49=7235=A34=84749=CLIENT1952=20250910-11:16:02.76056=BROKER198=0108=3010=139
+20250910-11:16:02: Sent ResendRequest FROM: 846 TO: infinity
+20250910-11:16:02: Enqueued at pos 848: 8=FIX.4.49=6935=234=84849=CLIENT1952=20250910-11:16:02.85056=BROKER17=316=010=231
+20250910-11:16:02: Received ResendRequest FROM: 3 TO: infinity
+20250910-11:16:02: Resending message: 3
+20250910-11:16:02: Resending message: 4
+20250910-11:16:02: Resending message: 5
+20250910-11:16:02: Sent SequenceReset TO: 9
+20250910-11:16:02: ResendRequest for messages FROM 846 TO 846 has been satisfied.
+20250910-11:16:02: Received SequenceReset FROM: 846 TO: 849
+20250910-11:16:24: Initiated logout request
+20250910-11:16:24: Received logout response
+20250910-11:16:24: Disconnecting: Received logout response

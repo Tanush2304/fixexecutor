@@ -1,0 +1,114 @@
+20250910-11:25:57: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:25:57: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:26:00: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52874
+20250910-11:26:00: Acceptor heartbeat set to 30 seconds
+20250910-11:26:00: Received logon
+20250910-11:26:00: Responding to Logon request
+20250910-11:29:23: Initiated logout request
+20250910-11:29:23: Received logout response
+20250910-11:29:23: Disconnecting: Received logout response
+20250910-11:29:43: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:29:43: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:29:44: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52911
+20250910-11:29:44: Acceptor heartbeat set to 30 seconds
+20250910-11:29:44: Received logon
+20250910-11:29:44: Responding to Logon request
+20250910-11:30:23: Initiated logout request
+20250910-11:30:23: Received logout response
+20250910-11:30:23: Disconnecting: Received logout response
+20250910-11:30:30: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:30:30: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:30:30: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52917
+20250910-11:30:30: Acceptor heartbeat set to 30 seconds
+20250910-11:30:30: Received logon
+20250910-11:30:30: Responding to Logon request
+20250910-11:31:43: Initiated logout request
+20250910-11:31:43: Received logout response
+20250910-11:31:43: Disconnecting: Received logout response
+20250910-11:31:49: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:31:49: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:31:49: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52923
+20250910-11:31:49: Acceptor heartbeat set to 30 seconds
+20250910-11:31:49: Received logon
+20250910-11:31:49: Responding to Logon request
+20250910-11:31:56: Initiated logout request
+20250910-11:31:56: Received logout response
+20250910-11:31:56: Disconnecting: Received logout response
+20250910-11:32:02: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:32:02: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:32:02: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52925
+20250910-11:32:02: Acceptor heartbeat set to 30 seconds
+20250910-11:32:02: Received logon
+20250910-11:32:02: Responding to Logon request
+20250910-11:33:24: Initiated logout request
+20250910-11:33:24: Received logout response
+20250910-11:33:24: Disconnecting: Received logout response
+20250910-11:33:30: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:33:30: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:33:31: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52934
+20250910-11:33:31: Acceptor heartbeat set to 30 seconds
+20250910-11:33:31: Received logon
+20250910-11:33:31: Responding to Logon request
+20250910-11:33:54: Initiated logout request
+20250910-11:33:54: Received logout response
+20250910-11:33:54: Disconnecting: Received logout response
+20250910-11:33:57: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-11:33:57: Created session: FIX.4.4:BROKER1->CLIENT25
+20250910-11:34:00: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:52938
+20250910-11:34:00: Acceptor heartbeat set to 30 seconds
+20250910-11:34:00: Received logon
+20250910-11:34:00: Responding to Logon request
+20250910-11:34:24: Disconnecting: Socket exception (/192.168.0.42:52938): java.net.SocketException: Connection reset
+20250911-09:10:23: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:10:23: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT25
+20250911-09:10:23: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:18:10: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:18:10: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:27:23: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:50430
+20250911-09:27:23: Acceptor heartbeat set to 30 seconds
+20250911-09:27:23: Received logon
+20250911-09:27:23: Responding to Logon request
+20250911-09:28:47: Initiated logout request
+20250911-09:28:47: Received logout response
+20250911-09:28:47: Disconnecting: Received logout response
+20250911-09:28:53: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:28:53: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:28:53: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:50484
+20250911-09:28:53: Acceptor heartbeat set to 30 seconds
+20250911-09:28:53: Received logon
+20250911-09:28:53: Responding to Logon request
+20250911-09:29:00: Initiated logout request
+20250911-09:29:00: Received logout response
+20250911-09:29:00: Disconnecting: Received logout response
+20250911-09:30:25: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:30:25: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:30:27: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:50511
+20250911-09:30:27: Acceptor heartbeat set to 30 seconds
+20250911-09:30:27: Received logon
+20250911-09:30:27: Responding to Logon request
+20250911-09:30:36: Initiated logout request
+20250911-09:30:36: Received logout response
+20250911-09:30:36: Disconnecting: Received logout response
+20250911-09:30:41: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:30:41: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:30:42: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:50513
+20250911-09:30:42: Acceptor heartbeat set to 30 seconds
+20250911-09:30:42: Received logon
+20250911-09:30:42: Responding to Logon request
+20250911-09:30:57: Disconnecting: Socket exception (/192.168.0.42:50513): java.net.SocketException: Connection reset
+20250911-09:33:55: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:33:55: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:35:32: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:50554
+20250911-09:35:32: Acceptor heartbeat set to 30 seconds
+20250911-09:35:32: Received logon
+20250911-09:35:32: Responding to Logon request
+20250911-09:36:46: Initiated logout request
+20250911-09:36:46: Received logout response
+20250911-09:36:46: Disconnecting: Received logout response
+20250911-09:36:51: Session FIX.4.4:BROKER1->CLIENT25 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:36:51: Created session: FIX.4.4:BROKER1->CLIENT25
+20250911-09:36:57: Accepting session FIX.4.4:BROKER1->CLIENT25 from /192.168.0.42:50563
+20250911-09:36:57: Acceptor heartbeat set to 30 seconds
+20250911-09:36:57: Received logon
+20250911-09:36:57: Responding to Logon request
+20250911-09:37:01: Disconnecting: Socket exception (/192.168.0.42:50563): java.net.SocketException: Connection reset

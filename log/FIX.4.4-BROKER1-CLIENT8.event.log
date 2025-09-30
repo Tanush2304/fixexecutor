@@ -1,0 +1,170 @@
+20250908-11:43:20: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-11:43:20: Created session: FIX.4.4:BROKER1->CLIENT8
+20250908-11:46:30: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-11:46:30: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-10:08:18: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:08:18: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT8
+20250916-10:08:18: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-10:08:44: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:63439
+20250916-10:08:44: Acceptor heartbeat set to 30 seconds
+20250916-10:08:44: Received logon
+20250916-10:08:44: Responding to Logon request
+20250916-10:13:18: Disconnecting: Socket exception (/192.168.0.41:63439): java.net.SocketException: Connection reset
+20250916-10:13:24: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:63485
+20250916-10:13:24: Acceptor heartbeat set to 30 seconds
+20250916-10:13:24: Received logon
+20250916-10:13:24: Responding to Logon request
+20250916-10:13:45: Disconnecting: Socket exception (/192.168.0.41:63485): java.net.SocketException: Connection reset
+20250916-10:13:51: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:63493
+20250916-10:13:51: Acceptor heartbeat set to 30 seconds
+20250916-10:13:51: Received logon
+20250916-10:13:51: Responding to Logon request
+20250916-10:20:24: Disconnecting: Socket exception (/192.168.0.41:63493): java.net.SocketException: Connection reset
+20250916-10:29:43: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:29:43: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-10:41:35: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:63906
+20250916-10:41:35: Acceptor heartbeat set to 30 seconds
+20250916-10:41:35: Received logon
+20250916-10:41:35: Responding to Logon request
+20250916-10:41:35: Received ResendRequest FROM: 32 TO: infinity
+20250916-10:41:35: Resending message: 32
+20250916-10:41:35: Sent SequenceReset TO: 34
+20250916-10:42:39: Sent test request TEST
+20250916-10:42:43: Disconnecting: Socket exception (/192.168.0.41:63906): java.net.SocketException: Connection reset
+20250916-10:45:11: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:45:11: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-10:57:33: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54010
+20250916-10:57:33: Acceptor heartbeat set to 30 seconds
+20250916-10:57:33: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 1
+20250916-10:57:33: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 1
+20250916-10:57:38: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54012
+20250916-10:57:38: Acceptor heartbeat set to 30 seconds
+20250916-10:57:38: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 3
+20250916-10:57:38: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 3
+20250916-10:57:43: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54014
+20250916-10:57:43: Acceptor heartbeat set to 30 seconds
+20250916-10:57:43: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 5
+20250916-10:57:43: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 5
+20250916-10:57:48: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54016
+20250916-10:57:48: Acceptor heartbeat set to 30 seconds
+20250916-10:57:48: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 7
+20250916-10:57:48: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 7
+20250916-10:57:53: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54017
+20250916-10:57:53: Acceptor heartbeat set to 30 seconds
+20250916-10:57:53: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 9
+20250916-10:57:53: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 9
+20250916-10:57:58: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54018
+20250916-10:57:58: Acceptor heartbeat set to 30 seconds
+20250916-10:57:58: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 12
+20250916-10:57:58: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 12
+20250916-10:58:03: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54019
+20250916-10:58:03: Acceptor heartbeat set to 30 seconds
+20250916-10:58:03: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 14
+20250916-10:58:03: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 14
+20250916-10:58:08: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54020
+20250916-10:58:08: Acceptor heartbeat set to 30 seconds
+20250916-10:58:08: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 16
+20250916-10:58:08: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 16
+20250916-10:58:13: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54021
+20250916-10:58:13: Acceptor heartbeat set to 30 seconds
+20250916-10:58:13: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 18
+20250916-10:58:13: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 18
+20250916-10:58:18: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54022
+20250916-10:58:18: Acceptor heartbeat set to 30 seconds
+20250916-10:58:18: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 20
+20250916-10:58:18: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 20
+20250916-10:58:23: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54024
+20250916-10:58:23: Acceptor heartbeat set to 30 seconds
+20250916-10:58:23: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 22
+20250916-10:58:23: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 22
+20250916-10:58:28: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54025
+20250916-10:58:28: Acceptor heartbeat set to 30 seconds
+20250916-10:58:28: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 24
+20250916-10:58:28: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 24
+20250916-10:58:33: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:54028
+20250916-10:58:33: Acceptor heartbeat set to 30 seconds
+20250916-10:58:33: quickfix.SessionException MsgSeqNum too low, expecting 35 but received 26
+20250916-10:58:33: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 35 but received 26
+20250916-11:01:24: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:63914
+20250916-11:01:24: Acceptor heartbeat set to 30 seconds
+20250916-11:01:24: Received logon
+20250916-11:01:24: Responding to Logon request
+20250916-11:01:24: Received ResendRequest FROM: 35 TO: infinity
+20250916-11:01:24: Sent SequenceReset TO: 51
+20250916-11:01:43: Initiated logout request
+20250916-11:01:43: Received logout response
+20250916-11:01:43: Disconnecting: Received logout response
+20250916-11:01:52: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:01:52: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-11:03:28: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64089
+20250916-11:03:28: Acceptor heartbeat set to 30 seconds
+20250916-11:03:28: Received logon
+20250916-11:03:28: Responding to Logon request
+20250916-11:07:42: Disconnecting: Socket exception (/192.168.0.41:64089): java.net.SocketException: Connection reset
+20250916-11:07:48: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64161
+20250916-11:07:48: Acceptor heartbeat set to 30 seconds
+20250916-11:07:48: Received logon
+20250916-11:07:48: Responding to Logon request
+20250916-11:08:50: Disconnecting: Socket exception (/192.168.0.41:64161): java.net.SocketException: Connection reset
+20250916-11:23:10: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.42:50246
+20250916-11:23:10: Acceptor heartbeat set to 30 seconds
+20250916-11:23:10: quickfix.SessionException MsgSeqNum too low, expecting 52 but received 28
+20250916-11:23:10: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 52 but received 28
+20250916-11:24:00: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:24:00: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-11:24:44: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64481
+20250916-11:24:44: Acceptor heartbeat set to 30 seconds
+20250916-11:24:44: Received logon
+20250916-11:24:44: Responding to Logon request
+20250916-11:24:45: Received ResendRequest FROM: 66 TO: infinity
+20250916-11:24:45: Sent SequenceReset TO: 67
+20250916-11:24:45: Resending message: 67
+20250916-11:24:45: Resending message: 68
+20250916-11:24:45: Sent SequenceReset TO: 70
+20250916-11:25:05: Initiated logout request
+20250916-11:25:05: Received logout response
+20250916-11:25:05: Disconnecting: Received logout response
+20250916-11:25:08: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:25:08: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-11:25:11: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64485
+20250916-11:25:11: Acceptor heartbeat set to 30 seconds
+20250916-11:25:11: Received logon
+20250916-11:25:11: Responding to Logon request
+20250916-11:25:11: MsgSeqNum too high, expecting 56 but received 58: 8=FIX.4.49=7035=A34=5849=CLIENT852=20250916-11:25:20.95856=BROKER198=0108=3010=048
+20250916-11:25:11: Enqueued at pos 58: 8=FIX.4.49=7035=A34=5849=CLIENT852=20250916-11:25:20.95856=BROKER198=0108=3010=048
+20250916-11:25:11: Sent ResendRequest FROM: 56 TO: infinity
+20250916-11:25:12: ResendRequest for messages FROM 56 TO 57 has been satisfied.
+20250916-11:25:12: Processing queued message: 58
+20250916-11:26:32: Initiated logout request
+20250916-11:26:32: Received logout response
+20250916-11:26:32: Disconnecting: Received logout response
+20250916-11:26:47: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:26:47: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-11:26:49: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64525
+20250916-11:26:49: Acceptor heartbeat set to 30 seconds
+20250916-11:26:49: Received logon
+20250916-11:26:49: Responding to Logon request
+20250916-11:26:58: Disconnecting: Socket exception (/192.168.0.41:64525): java.net.SocketException: Connection reset
+20250916-11:27:09: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64537
+20250916-11:27:09: Acceptor heartbeat set to 30 seconds
+20250916-11:27:09: Received logon
+20250916-11:27:09: Responding to Logon request
+20250916-11:27:49: Initiated logout request
+20250916-11:27:49: Received logout response
+20250916-11:27:49: Disconnecting: Received logout response
+20250916-11:27:52: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:27:52: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-11:27:55: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64546
+20250916-11:27:55: Acceptor heartbeat set to 30 seconds
+20250916-11:27:55: Received logon
+20250916-11:27:55: Responding to Logon request
+20250916-11:28:37: Disconnecting: Socket (/192.168.0.41:64546): java.net.SocketException: Connection reset
+20250916-11:28:41: Session FIX.4.4:BROKER1->CLIENT8 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:28:41: Created session: FIX.4.4:BROKER1->CLIENT8
+20250916-11:28:47: Accepting session FIX.4.4:BROKER1->CLIENT8 from /192.168.0.41:64558
+20250916-11:28:47: Acceptor heartbeat set to 30 seconds
+20250916-11:28:47: Received logon
+20250916-11:28:47: Responding to Logon request
+20250916-11:30:09: Initiated logout request
+20250916-11:30:09: Received logout response
+20250916-11:30:09: Disconnecting: Received logout response

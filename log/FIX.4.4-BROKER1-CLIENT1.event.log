@@ -60274,3 +60274,3013 @@ Caused by: java.sql.SQLException: No suitable driver found for jdbc:mysql://
 20250905-11:43:11: Received logon
 20250905-11:43:11: Responding to Logon request
 20250905-11:50:05: Disconnecting: Timed out waiting for heartbeat
+20250908-08:53:22: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-08:53:22: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT1
+20250908-08:53:22: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-08:54:33: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50165
+20250908-08:54:33: Acceptor heartbeat set to 30 seconds
+20250908-08:54:33: Received logon
+20250908-08:54:33: Responding to Logon request
+20250908-08:55:03: Disconnecting: Socket exception (/192.168.0.39:50165): java.net.SocketException: Connection reset
+20250908-08:55:11: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50173
+20250908-08:55:11: Acceptor heartbeat set to 30 seconds
+20250908-08:55:11: Received logon
+20250908-08:55:11: Responding to Logon request
+20250908-08:55:50: Disconnecting: Socket exception (/192.168.0.39:50173): java.net.SocketException: Connection reset
+20250908-08:57:13: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50192
+20250908-08:57:13: Acceptor heartbeat set to 30 seconds
+20250908-08:57:13: Received logon
+20250908-08:57:13: Responding to Logon request
+20250908-09:08:26: Disconnecting: Socket exception (/192.168.0.39:50192): java.net.SocketException: Connection reset
+20250908-09:08:36: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50247
+20250908-09:08:36: Acceptor heartbeat set to 30 seconds
+20250908-09:08:36: Received logon
+20250908-09:08:36: Responding to Logon request
+20250908-09:12:57: Disconnecting: Socket exception (/192.168.0.39:50247): java.net.SocketException: Connection reset
+20250908-09:14:08: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50273
+20250908-09:14:08: Acceptor heartbeat set to 30 seconds
+20250908-09:14:08: Received logon
+20250908-09:14:08: Responding to Logon request
+20250908-09:15:03: Disconnecting: Socket exception (/192.168.0.39:50273): java.net.SocketException: Connection reset
+20250908-09:18:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50352
+20250908-09:18:58: Acceptor heartbeat set to 30 seconds
+20250908-09:18:58: Received logon
+20250908-09:18:58: Responding to Logon request
+20250908-09:21:37: Disconnecting: Socket exception (/192.168.0.39:50352): java.net.SocketException: Connection reset
+20250908-09:21:47: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50459
+20250908-09:21:47: Acceptor heartbeat set to 30 seconds
+20250908-09:21:47: Received logon
+20250908-09:21:47: Responding to Logon request
+20250908-09:22:31: Disconnecting: Socket exception (/192.168.0.39:50459): java.net.SocketException: Connection reset
+20250908-09:30:10: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50537
+20250908-09:30:10: Acceptor heartbeat set to 30 seconds
+20250908-09:30:10: Received logon
+20250908-09:30:10: Responding to Logon request
+20250908-09:51:18: Disconnecting: Socket exception (/192.168.0.39:50537): java.net.SocketException: Connection reset
+20250908-09:53:37: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50708
+20250908-09:53:37: Acceptor heartbeat set to 30 seconds
+20250908-09:53:37: Received logon
+20250908-09:53:37: Responding to Logon request
+20250908-10:07:35: Disconnecting: Socket exception (/192.168.0.39:50708): java.net.SocketException: Connection reset
+20250908-10:07:45: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50773
+20250908-10:07:45: Acceptor heartbeat set to 30 seconds
+20250908-10:07:45: Received logon
+20250908-10:07:45: Responding to Logon request
+20250908-10:09:52: Disconnecting: Socket exception (/192.168.0.39:50773): java.net.SocketException: Connection reset
+20250908-10:13:21: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:13:21: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:14:03: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50820
+20250908-10:14:03: Acceptor heartbeat set to 30 seconds
+20250908-10:14:03: Received logon
+20250908-10:14:03: Responding to Logon request
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:29: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:29: Resending message: 133
+20250908-10:14:29: Resending message: 134
+20250908-10:14:29: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:30: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:30: Resending message: 133
+20250908-10:14:30: Resending message: 134
+20250908-10:14:30: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:31: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:31: Resending message: 133
+20250908-10:14:31: Resending message: 134
+20250908-10:14:31: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:32: Resending message: 135
+20250908-10:14:32: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:32: Resending message: 133
+20250908-10:14:32: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:33: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:33: Resending message: 133
+20250908-10:14:33: Resending message: 134
+20250908-10:14:33: Resending message: 135
+20250908-10:14:34: Disconnecting: Socket exception (/192.168.0.39:50820): java.net.SocketException: Connection reset
+20250908-10:14:45: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:14:45: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:14:54: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50825
+20250908-10:14:54: Acceptor heartbeat set to 30 seconds
+20250908-10:14:54: Received logon
+20250908-10:14:54: Responding to Logon request
+20250908-10:14:54: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:14:54: Resending message: 133
+20250908-10:14:54: Resending message: 134
+20250908-10:14:54: Resending message: 135
+20250908-10:14:54: Sent SequenceReset TO: 137
+20250908-10:16:12: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:16:12: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:16:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50859
+20250908-10:16:24: Acceptor heartbeat set to 30 seconds
+20250908-10:16:24: Received logon
+20250908-10:16:24: Responding to Logon request
+20250908-10:16:24: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:16:24: Resending message: 133
+20250908-10:16:24: Resending message: 134
+20250908-10:16:24: Resending message: 135
+20250908-10:16:24: Sent SequenceReset TO: 137
+20250908-10:16:24: Resending message: 137
+20250908-10:16:24: Resending message: 138
+20250908-10:16:24: Resending message: 139
+20250908-10:16:24: Resending message: 140
+20250908-10:16:24: Resending message: 141
+20250908-10:16:24: Resending message: 142
+20250908-10:16:24: Resending message: 143
+20250908-10:16:24: Resending message: 144
+20250908-10:16:24: Resending message: 145
+20250908-10:16:24: Sent SequenceReset TO: 148
+20250908-10:16:51: Disconnecting: Socket exception (/192.168.0.39:50859): java.net.SocketException: Connection reset
+20250908-10:16:58: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:16:58: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:16:59: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50865
+20250908-10:16:59: Acceptor heartbeat set to 30 seconds
+20250908-10:16:59: Received logon
+20250908-10:16:59: Responding to Logon request
+20250908-10:16:59: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:16:59: Resending message: 133
+20250908-10:16:59: Resending message: 134
+20250908-10:16:59: Resending message: 135
+20250908-10:16:59: Sent SequenceReset TO: 137
+20250908-10:16:59: Resending message: 137
+20250908-10:16:59: Resending message: 138
+20250908-10:16:59: Resending message: 139
+20250908-10:16:59: Resending message: 140
+20250908-10:16:59: Resending message: 141
+20250908-10:16:59: Resending message: 142
+20250908-10:16:59: Resending message: 143
+20250908-10:16:59: Resending message: 144
+20250908-10:16:59: Resending message: 145
+20250908-10:16:59: Sent SequenceReset TO: 148
+20250908-10:16:59: Resending message: 148
+20250908-10:16:59: Sent SequenceReset TO: 150
+20250908-10:17:13: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:17:13: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:17:16: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50868
+20250908-10:17:16: Acceptor heartbeat set to 30 seconds
+20250908-10:17:16: Received logon
+20250908-10:17:16: Responding to Logon request
+20250908-10:17:16: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:17:16: Resending message: 133
+20250908-10:17:16: Resending message: 134
+20250908-10:17:16: Resending message: 135
+20250908-10:17:16: Sent SequenceReset TO: 137
+20250908-10:17:16: Resending message: 137
+20250908-10:17:16: Resending message: 138
+20250908-10:17:16: Resending message: 139
+20250908-10:17:16: Resending message: 140
+20250908-10:17:16: Resending message: 141
+20250908-10:17:16: Resending message: 142
+20250908-10:17:16: Resending message: 143
+20250908-10:17:16: Resending message: 144
+20250908-10:17:16: Resending message: 145
+20250908-10:17:16: Sent SequenceReset TO: 148
+20250908-10:17:16: Resending message: 148
+20250908-10:17:16: Sent SequenceReset TO: 151
+20250908-10:17:38: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:17:38: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:17:51: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50873
+20250908-10:17:51: Acceptor heartbeat set to 30 seconds
+20250908-10:17:51: Received logon
+20250908-10:17:51: Responding to Logon request
+20250908-10:17:51: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:17:51: Resending message: 133
+20250908-10:17:51: Resending message: 134
+20250908-10:17:51: Resending message: 135
+20250908-10:17:51: Sent SequenceReset TO: 137
+20250908-10:17:51: Resending message: 137
+20250908-10:17:51: Resending message: 138
+20250908-10:17:51: Resending message: 139
+20250908-10:17:51: Resending message: 140
+20250908-10:17:51: Resending message: 141
+20250908-10:17:51: Resending message: 142
+20250908-10:17:51: Resending message: 143
+20250908-10:17:51: Resending message: 144
+20250908-10:17:51: Resending message: 145
+20250908-10:17:51: Sent SequenceReset TO: 148
+20250908-10:17:51: Resending message: 148
+20250908-10:17:51: Sent SequenceReset TO: 152
+20250908-10:18:33: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:18:33: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:18:34: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50878
+20250908-10:18:34: Acceptor heartbeat set to 30 seconds
+20250908-10:18:34: Received logon
+20250908-10:18:34: Responding to Logon request
+20250908-10:18:34: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:18:34: Resending message: 133
+20250908-10:18:34: Resending message: 134
+20250908-10:18:34: Resending message: 135
+20250908-10:18:34: Sent SequenceReset TO: 137
+20250908-10:18:34: Resending message: 137
+20250908-10:18:34: Resending message: 138
+20250908-10:18:34: Resending message: 139
+20250908-10:18:34: Resending message: 140
+20250908-10:18:34: Resending message: 141
+20250908-10:18:34: Resending message: 142
+20250908-10:18:34: Resending message: 143
+20250908-10:18:34: Resending message: 144
+20250908-10:18:34: Resending message: 145
+20250908-10:18:34: Sent SequenceReset TO: 148
+20250908-10:18:34: Resending message: 148
+20250908-10:18:34: Sent SequenceReset TO: 154
+20250908-10:19:14: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:19:14: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:19:15: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50887
+20250908-10:19:15: Acceptor heartbeat set to 30 seconds
+20250908-10:19:15: Received logon
+20250908-10:19:15: Responding to Logon request
+20250908-10:19:15: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:19:15: Resending message: 133
+20250908-10:19:15: Resending message: 134
+20250908-10:19:15: Resending message: 135
+20250908-10:19:15: Sent SequenceReset TO: 137
+20250908-10:19:15: Resending message: 137
+20250908-10:19:15: Resending message: 138
+20250908-10:19:15: Resending message: 139
+20250908-10:19:15: Resending message: 140
+20250908-10:19:15: Resending message: 141
+20250908-10:19:15: Resending message: 142
+20250908-10:19:15: Resending message: 143
+20250908-10:19:15: Resending message: 144
+20250908-10:19:15: Resending message: 145
+20250908-10:19:15: Sent SequenceReset TO: 148
+20250908-10:19:15: Resending message: 148
+20250908-10:19:15: Sent SequenceReset TO: 156
+20250908-10:19:34: Disconnecting: Socket exception (/192.168.0.39:50887): java.net.SocketException: Connection reset
+20250908-10:20:06: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:20:06: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:20:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50893
+20250908-10:20:24: Acceptor heartbeat set to 30 seconds
+20250908-10:20:24: Received logon
+20250908-10:20:24: Responding to Logon request
+20250908-10:20:24: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:20:24: Resending message: 133
+20250908-10:20:24: Resending message: 134
+20250908-10:20:24: Resending message: 135
+20250908-10:20:24: Sent SequenceReset TO: 137
+20250908-10:20:24: Resending message: 137
+20250908-10:20:24: Resending message: 138
+20250908-10:20:24: Resending message: 139
+20250908-10:20:24: Resending message: 140
+20250908-10:20:24: Resending message: 141
+20250908-10:20:24: Resending message: 142
+20250908-10:20:24: Resending message: 143
+20250908-10:20:24: Resending message: 144
+20250908-10:20:24: Resending message: 145
+20250908-10:20:24: Sent SequenceReset TO: 148
+20250908-10:20:24: Resending message: 148
+20250908-10:20:24: Sent SequenceReset TO: 157
+20250908-10:21:06: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-10:21:06: Created session: FIX.4.4:BROKER1->CLIENT1
+20250908-10:21:34: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50905
+20250908-10:21:34: Acceptor heartbeat set to 30 seconds
+20250908-10:21:34: Received logon
+20250908-10:21:34: Responding to Logon request
+20250908-10:21:34: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:21:34: Resending message: 133
+20250908-10:21:34: Resending message: 134
+20250908-10:21:34: Resending message: 135
+20250908-10:21:34: Sent SequenceReset TO: 137
+20250908-10:21:34: Resending message: 137
+20250908-10:21:34: Resending message: 138
+20250908-10:21:34: Resending message: 139
+20250908-10:21:34: Resending message: 140
+20250908-10:21:34: Resending message: 141
+20250908-10:21:34: Resending message: 142
+20250908-10:21:34: Resending message: 143
+20250908-10:21:34: Resending message: 144
+20250908-10:21:34: Resending message: 145
+20250908-10:21:34: Sent SequenceReset TO: 148
+20250908-10:21:34: Resending message: 148
+20250908-10:21:34: Sent SequenceReset TO: 159
+20250908-10:22:25: Disconnecting: Socket exception (/192.168.0.39:50905): java.net.SocketException: Connection reset
+20250908-10:24:42: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.39:50950
+20250908-10:24:42: Acceptor heartbeat set to 30 seconds
+20250908-10:24:42: Received logon
+20250908-10:24:42: Responding to Logon request
+20250908-10:24:42: MsgSeqNum too high, expecting 618 but received 619: 8=FIX.4.49=7135=A34=61949=CLIENT152=20250908-10:24:36.83956=BROKER198=0108=3010=097
+20250908-10:24:42: Enqueued at pos 619: 8=FIX.4.49=7135=A34=61949=CLIENT152=20250908-10:24:36.83956=BROKER198=0108=3010=097
+20250908-10:24:42: Sent ResendRequest FROM: 618 TO: infinity
+20250908-10:24:42: Enqueued at pos 620: 8=FIX.4.49=7035=234=62049=CLIENT152=20250908-10:24:36.95556=BROKER17=13316=010=016
+20250908-10:24:42: Received ResendRequest FROM: 133 TO: infinity
+20250908-10:24:42: Resending message: 133
+20250908-10:24:42: Resending message: 134
+20250908-10:24:42: Resending message: 135
+20250908-10:24:42: Sent SequenceReset TO: 137
+20250908-10:24:42: Resending message: 137
+20250908-10:24:42: Resending message: 138
+20250908-10:24:42: Resending message: 139
+20250908-10:24:42: Resending message: 140
+20250908-10:24:42: Resending message: 141
+20250908-10:24:42: Resending message: 142
+20250908-10:24:42: Resending message: 143
+20250908-10:24:42: Resending message: 144
+20250908-10:24:42: Resending message: 145
+20250908-10:24:42: Sent SequenceReset TO: 148
+20250908-10:24:42: Resending message: 148
+20250908-10:24:42: Sent SequenceReset TO: 162
+20250908-10:24:42: ResendRequest for messages FROM 618 TO 618 has been satisfied.
+20250908-10:24:42: Received SequenceReset FROM: 618 TO: 621
+20250911-09:47:13: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:47:13: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT1
+20250911-09:47:13: Created session: FIX.4.4:BROKER1->CLIENT1
+20250911-09:47:28: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50678
+20250911-09:47:28: Acceptor heartbeat set to 30 seconds
+20250911-09:47:28: Received logon
+20250911-09:47:28: Responding to Logon request
+20250911-09:48:50: Initiated logout request
+20250911-09:48:50: Received logout response
+20250911-09:48:50: Disconnecting: Received logout response
+20250911-09:48:53: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:48:53: Created session: FIX.4.4:BROKER1->CLIENT1
+20250911-09:48:56: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50694
+20250911-09:48:56: Acceptor heartbeat set to 30 seconds
+20250911-09:48:56: Received logon
+20250911-09:48:56: Responding to Logon request
+20250911-09:52:41: Initiated logout request
+20250911-09:52:41: Received logout response
+20250911-09:52:41: Disconnecting: Received logout response
+20250911-09:52:45: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:52:45: Created session: FIX.4.4:BROKER1->CLIENT1
+20250911-09:52:47: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50708
+20250911-09:52:47: Acceptor heartbeat set to 30 seconds
+20250911-09:52:47: Received logon
+20250911-09:52:47: Responding to Logon request
+20250911-09:53:09: Disconnecting: Socket exception (/192.168.0.42:50708): java.net.SocketException: Connection reset
+20250911-09:58:07: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:58:07: Created session: FIX.4.4:BROKER1->CLIENT1
+20250911-09:59:21: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:59:21: Created session: FIX.4.4:BROKER1->CLIENT1
+20250911-09:59:26: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:59:26: Created session: FIX.4.4:BROKER1->CLIENT1
+20250911-10:00:17: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50796
+20250911-10:00:17: Acceptor heartbeat set to 30 seconds
+20250911-10:00:17: Received logon
+20250911-10:00:17: Responding to Logon request
+20250911-10:02:11: Initiated logout request
+20250911-10:02:11: Received logout response
+20250911-10:02:11: Disconnecting: Received logout response
+20250912-09:09:23: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-09:09:23: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT1
+20250912-09:09:23: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-09:09:26: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54273
+20250912-09:09:26: Acceptor heartbeat set to 30 seconds
+20250912-09:09:26: Received logon
+20250912-09:09:26: Responding to Logon request
+20250912-09:10:11: Disconnecting: Socket exception (/192.168.0.42:54273): java.net.SocketException: Connection reset
+20250912-09:10:20: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54281
+20250912-09:10:20: Acceptor heartbeat set to 30 seconds
+20250912-09:10:20: Received logon
+20250912-09:10:20: Responding to Logon request
+20250912-09:15:36: Initiated logout request
+20250912-09:15:36: Received logout response
+20250912-09:15:36: Disconnecting: Received logout response
+20250912-09:15:51: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-09:15:51: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-09:16:02: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54327
+20250912-09:16:02: Acceptor heartbeat set to 30 seconds
+20250912-09:16:02: Received logon
+20250912-09:16:02: Responding to Logon request
+20250912-09:18:26: Disconnecting: Socket exception (/192.168.0.42:54327): java.net.SocketException: Connection reset
+20250912-09:18:34: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54350
+20250912-09:18:34: Acceptor heartbeat set to 30 seconds
+20250912-09:18:34: Received logon
+20250912-09:18:34: Responding to Logon request
+20250912-09:31:52: Disconnecting: Socket exception (/192.168.0.42:54350): java.net.SocketException: Connection reset
+20250912-09:31:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54409
+20250912-09:31:58: Acceptor heartbeat set to 30 seconds
+20250912-09:31:58: Received logon
+20250912-09:31:58: Responding to Logon request
+20250912-09:32:21: Disconnecting: Socket exception (/192.168.0.42:54409): java.net.SocketException: Connection reset
+20250912-09:32:28: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54414
+20250912-09:32:28: Acceptor heartbeat set to 30 seconds
+20250912-09:32:28: Received logon
+20250912-09:32:28: Responding to Logon request
+20250912-09:37:21: Initiated logout request
+20250912-09:37:21: Received logout response
+20250912-09:37:21: Disconnecting: Received logout response
+20250912-10:07:07: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-10:07:07: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-10:07:09: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55380
+20250912-10:07:09: Acceptor heartbeat set to 30 seconds
+20250912-10:07:09: Received logon
+20250912-10:07:09: Responding to Logon request
+20250912-10:07:09: MsgSeqNum too high, expecting 61 but received 63: 8=FIX.4.49=7035=A34=6349=CLIENT152=20250912-10:07:06.18056=BROKER198=0108=3010=023
+20250912-10:07:09: Enqueued at pos 63: 8=FIX.4.49=7035=A34=6349=CLIENT152=20250912-10:07:06.18056=BROKER198=0108=3010=023
+20250912-10:07:09: Sent ResendRequest FROM: 61 TO: infinity
+20250912-10:07:09: ResendRequest for messages FROM 61 TO 62 has been satisfied.
+20250912-10:07:09: Processing queued message: 63
+20250912-10:08:31: Disconnecting: Socket exception (/192.168.0.42:55380): java.net.SocketException: Connection reset
+20250912-10:08:41: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55413
+20250912-10:08:41: Acceptor heartbeat set to 30 seconds
+20250912-10:08:41: Received logon
+20250912-10:08:41: Responding to Logon request
+20250912-10:09:02: Disconnecting: Socket exception (/192.168.0.42:55413): java.net.SocketException: Connection reset
+20250912-10:09:08: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55420
+20250912-10:09:08: Acceptor heartbeat set to 30 seconds
+20250912-10:09:08: Received logon
+20250912-10:09:08: Responding to Logon request
+20250912-10:12:51: Disconnecting: Socket exception (/192.168.0.42:55420): java.net.SocketException: Connection reset
+20250912-10:13:01: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55440
+20250912-10:13:01: Acceptor heartbeat set to 30 seconds
+20250912-10:13:01: Received logon
+20250912-10:13:01: Responding to Logon request
+20250912-10:19:33: Disconnecting: Socket exception (/192.168.0.42:55440): java.net.SocketException: Connection reset
+20250912-10:19:46: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55495
+20250912-10:19:46: Acceptor heartbeat set to 30 seconds
+20250912-10:19:46: Received logon
+20250912-10:19:46: Responding to Logon request
+20250912-10:20:36: Disconnecting: Socket exception (/192.168.0.42:55495): java.net.SocketException: Connection reset
+20250912-10:20:45: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55502
+20250912-10:20:45: Acceptor heartbeat set to 30 seconds
+20250912-10:20:45: Received logon
+20250912-10:20:45: Responding to Logon request
+20250912-10:33:48: Disconnecting: Socket exception (/192.168.0.42:55502): java.net.SocketException: Connection reset
+20250912-10:33:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55599
+20250912-10:33:58: Acceptor heartbeat set to 30 seconds
+20250912-10:33:58: Received logon
+20250912-10:33:58: Responding to Logon request
+20250912-10:34:46: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:65215 since session is already established from /192.168.0.42:55599
+20250912-10:34:51: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:65217 since session is already established from /192.168.0.42:55599
+20250912-10:34:56: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:65220 since session is already established from /192.168.0.42:55599
+20250912-10:35:01: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:65221 since session is already established from /192.168.0.42:55599
+20250912-10:35:06: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:65222 since session is already established from /192.168.0.42:55599
+20250912-10:35:11: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:65224 since session is already established from /192.168.0.42:55599
+20250912-10:35:15: Initiated logout request
+20250912-10:35:15: Received logout response
+20250912-10:35:15: Disconnecting: Received logout response
+20250912-10:35:35: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-10:35:35: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-10:35:38: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55633
+20250912-10:35:38: Acceptor heartbeat set to 30 seconds
+20250912-10:35:38: Received logon
+20250912-10:35:38: Responding to Logon request
+20250912-10:41:09: Initiated logout request
+20250912-10:41:09: Received logout response
+20250912-10:41:09: Disconnecting: Received logout response
+20250912-10:41:20: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-10:41:20: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-10:41:20: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55694
+20250912-10:41:20: Acceptor heartbeat set to 30 seconds
+20250912-10:41:20: Received logon
+20250912-10:41:20: Responding to Logon request
+20250912-10:41:28: Disconnecting: Socket exception (/192.168.0.42:55694): java.net.SocketException: Connection reset
+20250912-10:41:39: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55700
+20250912-10:41:39: Acceptor heartbeat set to 30 seconds
+20250912-10:41:39: Received logon
+20250912-10:41:39: Responding to Logon request
+20250912-10:49:27: Initiated logout request
+20250912-10:49:27: Received logout response
+20250912-10:49:27: Disconnecting: Received logout response
+20250912-10:49:35: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-10:49:35: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-10:49:38: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55746
+20250912-10:49:38: Acceptor heartbeat set to 30 seconds
+20250912-10:49:38: Received logon
+20250912-10:49:38: Responding to Logon request
+20250912-11:13:02: Disconnecting: Socket exception (/192.168.0.42:55746): java.net.SocketException: Connection reset
+20250912-11:22:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:55867
+20250912-11:22:24: Acceptor heartbeat set to 30 seconds
+20250912-11:22:24: Received logon
+20250912-11:22:24: Responding to Logon request
+20250912-11:22:24: Received ResendRequest FROM: 202 TO: infinity
+20250912-11:22:24: Sent SequenceReset TO: 204
+20250912-11:30:42: Disconnecting: Socket exception (/192.168.0.42:55867): java.net.SocketException: Connection reset
+20250912-11:31:25: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250912-11:31:25: Created session: FIX.4.4:BROKER1->CLIENT1
+20250912-11:31:26: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:56939
+20250912-11:31:26: Acceptor heartbeat set to 30 seconds
+20250912-11:31:26: Received logon
+20250912-11:31:26: Responding to Logon request
+20250912-11:48:56: Disconnecting: Timed out waiting for heartbeat
+20250912-11:48:59: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:57132
+20250912-11:48:59: Acceptor heartbeat set to 30 seconds
+20250912-11:48:59: Received logon
+20250912-11:48:59: Responding to Logon request
+20250912-11:48:59: MsgSeqNum too high, expecting 227 but received 229: 8=FIX.4.49=7135=A34=22949=CLIENT152=20250912-11:48:55.41956=BROKER198=0108=3010=091
+20250912-11:48:59: Enqueued at pos 229: 8=FIX.4.49=7135=A34=22949=CLIENT152=20250912-11:48:55.41956=BROKER198=0108=3010=091
+20250912-11:48:59: Sent ResendRequest FROM: 227 TO: infinity
+20250912-11:48:59: Received SequenceReset FROM: 227 TO: 230
+20250912-11:49:29: ResendRequest for messages FROM 227 TO 228 has been satisfied.
+20250912-11:51:43: Disconnecting: Socket exception (/192.168.0.42:57132): java.net.SocketException: Connection reset
+20250912-11:55:16: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58677
+20250912-11:55:16: Acceptor heartbeat set to 30 seconds
+20250912-11:55:16: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 1
+20250912-11:55:16: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 1
+20250912-11:55:21: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58679
+20250912-11:55:21: Acceptor heartbeat set to 30 seconds
+20250912-11:55:21: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 3
+20250912-11:55:21: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 3
+20250912-11:55:26: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58680
+20250912-11:55:26: Acceptor heartbeat set to 30 seconds
+20250912-11:55:26: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 5
+20250912-11:55:26: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 5
+20250912-11:55:31: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58682
+20250912-11:55:31: Acceptor heartbeat set to 30 seconds
+20250912-11:55:31: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 7
+20250912-11:55:31: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 7
+20250912-11:55:36: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58683
+20250912-11:55:36: Acceptor heartbeat set to 30 seconds
+20250912-11:55:36: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 9
+20250912-11:55:36: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 9
+20250912-11:55:41: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58686
+20250912-11:55:41: Acceptor heartbeat set to 30 seconds
+20250912-11:55:41: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 11
+20250912-11:55:41: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 11
+20250912-11:55:46: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58687
+20250912-11:55:46: Acceptor heartbeat set to 30 seconds
+20250912-11:55:46: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 13
+20250912-11:55:46: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 13
+20250912-11:55:51: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58688
+20250912-11:55:51: Acceptor heartbeat set to 30 seconds
+20250912-11:55:51: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 15
+20250912-11:55:51: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 15
+20250912-11:55:56: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58689
+20250912-11:55:56: Acceptor heartbeat set to 30 seconds
+20250912-11:55:56: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 17
+20250912-11:55:56: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 17
+20250912-11:56:01: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58691
+20250912-11:56:01: Acceptor heartbeat set to 30 seconds
+20250912-11:56:01: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 19
+20250912-11:56:01: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 19
+20250912-11:56:06: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58706
+20250912-11:56:06: Acceptor heartbeat set to 30 seconds
+20250912-11:56:06: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 21
+20250912-11:56:06: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 21
+20250912-11:56:11: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58707
+20250912-11:56:11: Acceptor heartbeat set to 30 seconds
+20250912-11:56:11: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 23
+20250912-11:56:11: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 23
+20250912-11:56:16: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58709
+20250912-11:56:16: Acceptor heartbeat set to 30 seconds
+20250912-11:56:16: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 25
+20250912-11:56:16: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 25
+20250912-11:56:21: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58710
+20250912-11:56:21: Acceptor heartbeat set to 30 seconds
+20250912-11:56:21: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 27
+20250912-11:56:21: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 27
+20250912-11:56:26: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58711
+20250912-11:56:26: Acceptor heartbeat set to 30 seconds
+20250912-11:56:26: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 29
+20250912-11:56:26: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 29
+20250912-11:56:31: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58712
+20250912-11:56:31: Acceptor heartbeat set to 30 seconds
+20250912-11:56:31: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 31
+20250912-11:56:31: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 31
+20250912-11:56:36: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58713
+20250912-11:56:36: Acceptor heartbeat set to 30 seconds
+20250912-11:56:36: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 33
+20250912-11:56:36: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 33
+20250912-11:56:41: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58726
+20250912-11:56:41: Acceptor heartbeat set to 30 seconds
+20250912-11:56:41: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 35
+20250912-11:56:41: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 35
+20250912-11:56:46: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58727
+20250912-11:56:46: Acceptor heartbeat set to 30 seconds
+20250912-11:56:46: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 37
+20250912-11:56:46: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 37
+20250912-11:56:51: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58728
+20250912-11:56:51: Acceptor heartbeat set to 30 seconds
+20250912-11:56:51: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 39
+20250912-11:56:51: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 39
+20250912-11:56:56: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58729
+20250912-11:56:56: Acceptor heartbeat set to 30 seconds
+20250912-11:56:56: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 41
+20250912-11:56:56: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 41
+20250912-11:57:01: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58731
+20250912-11:57:01: Acceptor heartbeat set to 30 seconds
+20250912-11:57:01: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 43
+20250912-11:57:01: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 43
+20250912-11:57:06: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58732
+20250912-11:57:06: Acceptor heartbeat set to 30 seconds
+20250912-11:57:06: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 45
+20250912-11:57:06: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 45
+20250912-11:57:11: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58733
+20250912-11:57:11: Acceptor heartbeat set to 30 seconds
+20250912-11:57:11: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 47
+20250912-11:57:11: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 47
+20250912-11:57:16: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58734
+20250912-11:57:16: Acceptor heartbeat set to 30 seconds
+20250912-11:57:16: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 49
+20250912-11:57:16: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 49
+20250912-11:57:21: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58736
+20250912-11:57:21: Acceptor heartbeat set to 30 seconds
+20250912-11:57:21: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 51
+20250912-11:57:21: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 51
+20250912-11:57:26: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58737
+20250912-11:57:26: Acceptor heartbeat set to 30 seconds
+20250912-11:57:26: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 53
+20250912-11:57:26: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 53
+20250912-11:57:31: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58738
+20250912-11:57:31: Acceptor heartbeat set to 30 seconds
+20250912-11:57:31: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 55
+20250912-11:57:31: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 55
+20250912-11:57:37: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58739
+20250912-11:57:37: Acceptor heartbeat set to 30 seconds
+20250912-11:57:37: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 57
+20250912-11:57:37: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 57
+20250912-11:57:42: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58743
+20250912-11:57:42: Acceptor heartbeat set to 30 seconds
+20250912-11:57:42: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 59
+20250912-11:57:42: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 59
+20250912-11:57:47: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58762
+20250912-11:57:47: Acceptor heartbeat set to 30 seconds
+20250912-11:57:47: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 61
+20250912-11:57:47: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 61
+20250912-11:57:52: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58778
+20250912-11:57:52: Acceptor heartbeat set to 30 seconds
+20250912-11:57:52: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 63
+20250912-11:57:52: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 63
+20250912-11:57:57: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58799
+20250912-11:57:57: Acceptor heartbeat set to 30 seconds
+20250912-11:57:57: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 65
+20250912-11:57:57: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 65
+20250912-11:58:02: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58819
+20250912-11:58:02: Acceptor heartbeat set to 30 seconds
+20250912-11:58:02: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 67
+20250912-11:58:02: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 67
+20250912-11:58:07: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58824
+20250912-11:58:07: Acceptor heartbeat set to 30 seconds
+20250912-11:58:07: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 69
+20250912-11:58:07: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 69
+20250912-11:58:12: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58849
+20250912-11:58:12: Acceptor heartbeat set to 30 seconds
+20250912-11:58:12: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 71
+20250912-11:58:12: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 71
+20250912-11:58:17: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58852
+20250912-11:58:17: Acceptor heartbeat set to 30 seconds
+20250912-11:58:17: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 73
+20250912-11:58:17: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 73
+20250912-11:58:22: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58854
+20250912-11:58:22: Acceptor heartbeat set to 30 seconds
+20250912-11:58:22: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 75
+20250912-11:58:22: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 75
+20250912-11:58:27: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58855
+20250912-11:58:27: Acceptor heartbeat set to 30 seconds
+20250912-11:58:27: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 77
+20250912-11:58:27: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 77
+20250912-11:58:32: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58857
+20250912-11:58:32: Acceptor heartbeat set to 30 seconds
+20250912-11:58:32: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 79
+20250912-11:58:32: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 79
+20250912-11:58:37: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58859
+20250912-11:58:37: Acceptor heartbeat set to 30 seconds
+20250912-11:58:37: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 81
+20250912-11:58:37: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 81
+20250912-11:58:42: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58860
+20250912-11:58:42: Acceptor heartbeat set to 30 seconds
+20250912-11:58:42: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 83
+20250912-11:58:42: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 83
+20250912-11:58:47: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58866
+20250912-11:58:47: Acceptor heartbeat set to 30 seconds
+20250912-11:58:47: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 85
+20250912-11:58:47: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 85
+20250912-11:58:52: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58870
+20250912-11:58:52: Acceptor heartbeat set to 30 seconds
+20250912-11:58:52: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 87
+20250912-11:58:52: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 87
+20250912-11:58:57: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58872
+20250912-11:58:57: Acceptor heartbeat set to 30 seconds
+20250912-11:58:57: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 89
+20250912-11:58:57: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 89
+20250912-11:59:02: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58876
+20250912-11:59:02: Acceptor heartbeat set to 30 seconds
+20250912-11:59:02: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 91
+20250912-11:59:02: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 91
+20250912-11:59:07: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58881
+20250912-11:59:07: Acceptor heartbeat set to 30 seconds
+20250912-11:59:07: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 93
+20250912-11:59:07: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 93
+20250912-11:59:12: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58883
+20250912-11:59:12: Acceptor heartbeat set to 30 seconds
+20250912-11:59:12: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 95
+20250912-11:59:12: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 95
+20250912-11:59:17: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58884
+20250912-11:59:17: Acceptor heartbeat set to 30 seconds
+20250912-11:59:17: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 97
+20250912-11:59:17: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 97
+20250912-11:59:22: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58885
+20250912-11:59:22: Acceptor heartbeat set to 30 seconds
+20250912-11:59:22: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 99
+20250912-11:59:22: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 99
+20250912-11:59:27: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58886
+20250912-11:59:27: Acceptor heartbeat set to 30 seconds
+20250912-11:59:27: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 101
+20250912-11:59:27: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 101
+20250912-11:59:32: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58887
+20250912-11:59:32: Acceptor heartbeat set to 30 seconds
+20250912-11:59:32: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 103
+20250912-11:59:32: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 103
+20250912-11:59:37: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58888
+20250912-11:59:37: Acceptor heartbeat set to 30 seconds
+20250912-11:59:37: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 105
+20250912-11:59:37: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 105
+20250912-11:59:42: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58889
+20250912-11:59:42: Acceptor heartbeat set to 30 seconds
+20250912-11:59:42: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 107
+20250912-11:59:42: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 107
+20250912-11:59:47: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58890
+20250912-11:59:47: Acceptor heartbeat set to 30 seconds
+20250912-11:59:47: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 109
+20250912-11:59:47: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 109
+20250912-11:59:52: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58892
+20250912-11:59:52: Acceptor heartbeat set to 30 seconds
+20250912-11:59:52: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 111
+20250912-11:59:52: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 111
+20250912-11:59:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58898
+20250912-11:59:58: Acceptor heartbeat set to 30 seconds
+20250912-11:59:58: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 113
+20250912-11:59:58: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 113
+20250912-12:00:03: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58900
+20250912-12:00:03: Acceptor heartbeat set to 30 seconds
+20250912-12:00:03: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 115
+20250912-12:00:03: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 115
+20250912-12:00:08: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58901
+20250912-12:00:08: Acceptor heartbeat set to 30 seconds
+20250912-12:00:08: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 117
+20250912-12:00:08: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 117
+20250912-12:00:13: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58902
+20250912-12:00:13: Acceptor heartbeat set to 30 seconds
+20250912-12:00:13: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 119
+20250912-12:00:13: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 119
+20250912-12:00:18: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58903
+20250912-12:00:18: Acceptor heartbeat set to 30 seconds
+20250912-12:00:18: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 121
+20250912-12:00:18: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 121
+20250912-12:00:23: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58904
+20250912-12:00:23: Acceptor heartbeat set to 30 seconds
+20250912-12:00:23: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 123
+20250912-12:00:23: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 123
+20250912-12:00:28: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58905
+20250912-12:00:28: Acceptor heartbeat set to 30 seconds
+20250912-12:00:28: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 125
+20250912-12:00:28: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 125
+20250912-12:00:33: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58918
+20250912-12:00:33: Acceptor heartbeat set to 30 seconds
+20250912-12:00:33: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 127
+20250912-12:00:33: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 127
+20250912-12:00:38: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58919
+20250912-12:00:38: Acceptor heartbeat set to 30 seconds
+20250912-12:00:38: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 129
+20250912-12:00:38: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 129
+20250912-12:00:43: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58920
+20250912-12:00:43: Acceptor heartbeat set to 30 seconds
+20250912-12:00:43: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 131
+20250912-12:00:43: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 131
+20250912-12:00:48: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58921
+20250912-12:00:48: Acceptor heartbeat set to 30 seconds
+20250912-12:00:48: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 133
+20250912-12:00:48: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 133
+20250912-12:00:53: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58922
+20250912-12:00:53: Acceptor heartbeat set to 30 seconds
+20250912-12:00:53: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 135
+20250912-12:00:53: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 135
+20250912-12:00:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58923
+20250912-12:00:58: Acceptor heartbeat set to 30 seconds
+20250912-12:00:58: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 137
+20250912-12:00:58: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 137
+20250912-12:01:03: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58927
+20250912-12:01:03: Acceptor heartbeat set to 30 seconds
+20250912-12:01:03: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 139
+20250912-12:01:03: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 139
+20250912-12:01:03: quickfix.SessionException Logon state is not valid for message (MsgType=5)
+20250912-12:01:03: Already disconnected: Verifying message failed: quickfix.SessionException: Logon state is not valid for message (MsgType=5)
+20250912-12:01:08: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58930
+20250912-12:01:08: Acceptor heartbeat set to 30 seconds
+20250912-12:01:08: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 141
+20250912-12:01:08: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 141
+20250912-12:01:13: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58932
+20250912-12:01:13: Acceptor heartbeat set to 30 seconds
+20250912-12:01:13: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 143
+20250912-12:01:13: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 143
+20250912-12:01:18: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58935
+20250912-12:01:18: Acceptor heartbeat set to 30 seconds
+20250912-12:01:18: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 145
+20250912-12:01:18: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 145
+20250912-12:01:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58936
+20250912-12:01:24: Acceptor heartbeat set to 30 seconds
+20250912-12:01:24: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 147
+20250912-12:01:24: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 147
+20250912-12:01:29: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58937
+20250912-12:01:29: Acceptor heartbeat set to 30 seconds
+20250912-12:01:29: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 149
+20250912-12:01:29: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 149
+20250912-12:01:34: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58938
+20250912-12:01:34: Acceptor heartbeat set to 30 seconds
+20250912-12:01:34: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 151
+20250912-12:01:34: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 151
+20250912-12:01:39: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58939
+20250912-12:01:39: Acceptor heartbeat set to 30 seconds
+20250912-12:01:39: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 153
+20250912-12:01:39: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 153
+20250912-12:01:44: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58940
+20250912-12:01:44: Acceptor heartbeat set to 30 seconds
+20250912-12:01:44: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 155
+20250912-12:01:44: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 155
+20250912-12:01:49: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58943
+20250912-12:01:49: Acceptor heartbeat set to 30 seconds
+20250912-12:01:49: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 157
+20250912-12:01:49: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 157
+20250912-12:01:54: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58945
+20250912-12:01:54: Acceptor heartbeat set to 30 seconds
+20250912-12:01:54: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 159
+20250912-12:01:54: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 159
+20250912-12:01:59: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58946
+20250912-12:01:59: Acceptor heartbeat set to 30 seconds
+20250912-12:01:59: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 161
+20250912-12:01:59: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 161
+20250912-12:02:04: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58947
+20250912-12:02:04: Acceptor heartbeat set to 30 seconds
+20250912-12:02:04: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 163
+20250912-12:02:04: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 163
+20250912-12:02:09: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58948
+20250912-12:02:09: Acceptor heartbeat set to 30 seconds
+20250912-12:02:09: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 165
+20250912-12:02:09: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 165
+20250912-12:02:14: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58953
+20250912-12:02:14: Acceptor heartbeat set to 30 seconds
+20250912-12:02:14: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 167
+20250912-12:02:14: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 167
+20250912-12:02:19: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58954
+20250912-12:02:19: Acceptor heartbeat set to 30 seconds
+20250912-12:02:19: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 169
+20250912-12:02:19: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 169
+20250912-12:02:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58955
+20250912-12:02:24: Acceptor heartbeat set to 30 seconds
+20250912-12:02:24: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 171
+20250912-12:02:24: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 171
+20250912-12:02:33: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58961
+20250912-12:02:33: Acceptor heartbeat set to 30 seconds
+20250912-12:02:33: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 173
+20250912-12:02:33: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 173
+20250912-12:02:38: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58964
+20250912-12:02:38: Acceptor heartbeat set to 30 seconds
+20250912-12:02:38: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 175
+20250912-12:02:38: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 175
+20250912-12:02:43: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58966
+20250912-12:02:43: Acceptor heartbeat set to 30 seconds
+20250912-12:02:43: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 177
+20250912-12:02:43: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 177
+20250912-12:02:48: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58967
+20250912-12:02:48: Acceptor heartbeat set to 30 seconds
+20250912-12:02:48: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 179
+20250912-12:02:48: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 179
+20250912-12:02:53: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58970
+20250912-12:02:53: Acceptor heartbeat set to 30 seconds
+20250912-12:02:53: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 181
+20250912-12:02:53: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 181
+20250912-12:02:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58971
+20250912-12:02:58: Acceptor heartbeat set to 30 seconds
+20250912-12:02:58: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 183
+20250912-12:02:58: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 183
+20250912-12:03:03: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.37:58972
+20250912-12:03:03: Acceptor heartbeat set to 30 seconds
+20250912-12:03:03: quickfix.SessionException MsgSeqNum too low, expecting 235 but received 185
+20250912-12:03:03: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 235 but received 185
+20250912-12:03:08: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:49971
+20250912-12:03:08: Acceptor heartbeat set to 30 seconds
+20250912-12:03:08: Received logon
+20250912-12:03:08: Responding to Logon request
+20250912-12:03:08: Received ResendRequest FROM: 233 TO: infinity
+20250912-12:03:08: Sent SequenceReset TO: 327
+20250912-12:03:08: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58976 since session is already established from /192.168.0.42:49971
+20250912-12:03:13: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58979 since session is already established from /192.168.0.42:49971
+20250912-12:03:18: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58981 since session is already established from /192.168.0.42:49971
+20250912-12:03:23: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58982 since session is already established from /192.168.0.42:49971
+20250912-12:03:28: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58983 since session is already established from /192.168.0.42:49971
+20250912-12:03:33: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58984 since session is already established from /192.168.0.42:49971
+20250912-12:03:38: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58985 since session is already established from /192.168.0.42:49971
+20250912-12:03:43: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58986 since session is already established from /192.168.0.42:49971
+20250912-12:03:48: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58991 since session is already established from /192.168.0.42:49971
+20250912-12:03:53: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58992 since session is already established from /192.168.0.42:49971
+20250912-12:03:58: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58993 since session is already established from /192.168.0.42:49971
+20250912-12:04:03: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58995 since session is already established from /192.168.0.42:49971
+20250912-12:04:08: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58996 since session is already established from /192.168.0.42:49971
+20250912-12:04:13: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:58998 since session is already established from /192.168.0.42:49971
+20250912-12:04:19: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:59000 since session is already established from /192.168.0.42:49971
+20250912-12:04:24: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:59001 since session is already established from /192.168.0.42:49971
+20250912-12:04:29: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:59002 since session is already established from /192.168.0.42:49971
+20250912-12:04:34: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:59004 since session is already established from /192.168.0.42:49971
+20250915-09:05:46: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250915-09:05:46: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT1
+20250915-09:05:46: Created session: FIX.4.4:BROKER1->CLIENT1
+20250915-09:06:23: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250915-09:06:23: Created session: FIX.4.4:BROKER1->CLIENT1
+20250915-09:08:49: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50128
+20250915-09:08:49: Acceptor heartbeat set to 30 seconds
+20250915-09:08:49: Received logon
+20250915-09:08:49: Responding to Logon request
+20250915-09:13:22: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:51576 since session is already established from /192.168.0.42:50128
+20250915-09:13:27: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:51582 since session is already established from /192.168.0.42:50128
+20250915-09:13:32: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:51586 since session is already established from /192.168.0.42:50128
+20250915-09:13:37: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:51593 since session is already established from /192.168.0.42:50128
+20250915-09:13:43: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:51600 since session is already established from /192.168.0.42:50128
+20250915-09:13:48: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.37:51605 since session is already established from /192.168.0.42:50128
+20250915-09:20:25: Disconnecting: Socket exception (/192.168.0.42:50128): java.net.SocketException: Connection reset
+20250915-09:27:10: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50804
+20250915-09:27:10: Acceptor heartbeat set to 30 seconds
+20250915-09:27:10: Received logon
+20250915-09:27:10: Responding to Logon request
+20250915-09:27:11: Disconnecting: Socket exception (/192.168.0.42:50804): java.net.SocketException: Connection reset
+20250915-09:39:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50991
+20250915-09:39:24: Acceptor heartbeat set to 30 seconds
+20250915-09:39:24: Received logon
+20250915-09:39:24: Responding to Logon request
+20250915-09:40:33: Disconnecting: Socket exception (/192.168.0.42:50991): java.net.SocketException: Connection reset
+20250915-09:40:46: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51014
+20250915-09:40:46: Acceptor heartbeat set to 30 seconds
+20250915-09:40:46: Received logon
+20250915-09:40:46: Responding to Logon request
+20250915-09:43:59: Initiated logout request
+20250915-09:44:00: Received logout response
+20250915-09:44:00: Disconnecting: Received logout response
+20250915-09:44:07: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250915-09:44:07: Created session: FIX.4.4:BROKER1->CLIENT1
+20250915-09:44:10: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51043
+20250915-09:44:10: Acceptor heartbeat set to 30 seconds
+20250915-09:44:10: Received logon
+20250915-09:44:10: Responding to Logon request
+20250915-09:48:26: Disconnecting: Socket exception (/192.168.0.42:51043): java.net.SocketException: Connection reset
+20250915-09:48:36: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51071
+20250915-09:48:36: Acceptor heartbeat set to 30 seconds
+20250915-09:48:36: Received logon
+20250915-09:48:36: Responding to Logon request
+20250915-09:48:53: Disconnecting: Socket exception (/192.168.0.42:51071): java.net.SocketException: Connection reset
+20250915-09:50:48: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51097
+20250915-09:50:48: Acceptor heartbeat set to 30 seconds
+20250915-09:50:48: Received logon
+20250915-09:50:48: Responding to Logon request
+20250915-09:57:35: Disconnecting: Socket exception (/192.168.0.42:51097): java.net.SocketException: Connection reset
+20250915-09:58:50: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51146
+20250915-09:58:50: Acceptor heartbeat set to 30 seconds
+20250915-09:58:50: Received logon
+20250915-09:58:50: Responding to Logon request
+20250915-10:03:23: Disconnecting: Socket exception (/192.168.0.42:51146): java.net.SocketException: Connection reset
+20250915-10:05:03: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51214
+20250915-10:05:03: Acceptor heartbeat set to 30 seconds
+20250915-10:05:03: Received logon
+20250915-10:05:03: Responding to Logon request
+20250915-10:11:55: Disconnecting: Socket exception (/192.168.0.42:51214): java.net.SocketException: Connection reset
+20250915-10:12:07: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51276
+20250915-10:12:07: Acceptor heartbeat set to 30 seconds
+20250915-10:12:07: Received logon
+20250915-10:12:07: Responding to Logon request
+20250915-10:21:47: Disconnecting: Socket exception (/192.168.0.42:51276): java.net.SocketException: Connection reset
+20250915-10:22:01: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51385
+20250915-10:22:01: Acceptor heartbeat set to 30 seconds
+20250915-10:22:01: Received logon
+20250915-10:22:01: Responding to Logon request
+20250915-10:28:19: Disconnecting: Socket exception (/192.168.0.42:51385): java.net.SocketException: Connection reset
+20250915-10:28:33: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51435
+20250915-10:28:33: Acceptor heartbeat set to 30 seconds
+20250915-10:28:33: Received logon
+20250915-10:28:33: Responding to Logon request
+20250915-10:31:46: Disconnecting: Socket exception (/192.168.0.42:51435): java.net.SocketException: Connection reset
+20250915-10:31:59: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51468
+20250915-10:31:59: Acceptor heartbeat set to 30 seconds
+20250915-10:31:59: Received logon
+20250915-10:31:59: Responding to Logon request
+20250915-10:37:11: Disconnecting: Socket exception (/192.168.0.42:51468): java.net.SocketException: Connection reset
+20250915-10:37:26: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51512
+20250915-10:37:26: Acceptor heartbeat set to 30 seconds
+20250915-10:37:26: Received logon
+20250915-10:37:26: Responding to Logon request
+20250915-10:41:42: Disconnecting: Socket exception (/192.168.0.42:51512): java.net.SocketException: Connection reset
+20250915-10:41:56: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51546
+20250915-10:41:56: Acceptor heartbeat set to 30 seconds
+20250915-10:41:56: Received logon
+20250915-10:41:56: Responding to Logon request
+20250915-10:42:19: Disconnecting: Socket exception (/192.168.0.42:51546): java.net.SocketException: Connection reset
+20250915-10:42:58: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51559
+20250915-10:42:58: Acceptor heartbeat set to 30 seconds
+20250915-10:42:58: Received logon
+20250915-10:42:58: Responding to Logon request
+20250915-10:44:51: Initiated logout request
+20250915-10:44:51: Received logout response
+20250915-10:44:51: Disconnecting: Received logout response
+20250915-10:45:02: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250915-10:45:02: Created session: FIX.4.4:BROKER1->CLIENT1
+20250915-10:45:03: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51585
+20250915-10:45:03: Acceptor heartbeat set to 30 seconds
+20250915-10:45:03: Received logon
+20250915-10:45:03: Responding to Logon request
+20250915-10:51:24: Disconnecting: Socket exception (/192.168.0.42:51585): java.net.SocketException: Connection reset
+20250915-10:51:37: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51674
+20250915-10:51:37: Acceptor heartbeat set to 30 seconds
+20250915-10:51:37: Received logon
+20250915-10:51:37: Responding to Logon request
+20250915-11:18:54: Disconnecting: Timed out waiting for heartbeat
+20250915-11:19:00: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51975
+20250915-11:19:00: Acceptor heartbeat set to 30 seconds
+20250915-11:19:00: Received logon
+20250915-11:19:00: Responding to Logon request
+20250915-11:19:00: MsgSeqNum too high, expecting 185 but received 188: 8=FIX.4.49=7135=A34=18849=CLIENT152=20250915-11:19:02.15056=BROKER198=0108=3010=080
+20250915-11:19:00: Enqueued at pos 188: 8=FIX.4.49=7135=A34=18849=CLIENT152=20250915-11:19:02.15056=BROKER198=0108=3010=080
+20250915-11:19:00: Sent ResendRequest FROM: 185 TO: infinity
+20250915-11:19:00: Received SequenceReset FROM: 185 TO: 187
+20250915-11:19:00: ResendRequest for messages FROM 185 TO 187 has been satisfied.
+20250915-11:19:00: Processing queued message: 188
+20250915-11:19:50: Disconnecting: Socket exception (/192.168.0.42:51975): java.net.SocketException: Connection reset
+20250915-11:20:05: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:51999
+20250915-11:20:05: Acceptor heartbeat set to 30 seconds
+20250915-11:20:05: Received logon
+20250915-11:20:05: Responding to Logon request
+20250915-11:22:10: Disconnecting: Socket exception (/192.168.0.42:51999): java.net.SocketException: Connection reset
+20250915-11:22:22: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250915-11:22:22: Created session: FIX.4.4:BROKER1->CLIENT1
+20250915-11:22:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:52012
+20250915-11:22:24: Acceptor heartbeat set to 30 seconds
+20250915-11:22:24: Received logon
+20250915-11:22:24: Responding to Logon request
+20250915-11:22:24: Received ResendRequest FROM: 189 TO: infinity
+20250915-11:22:24: Resending message: 189
+20250915-11:22:24: Resending message: 190
+20250915-11:22:24: Sent SequenceReset TO: 192
+20250915-11:31:11: Disconnecting: Socket exception (/192.168.0.42:52012): java.net.SocketException: Connection reset
+20250916-09:06:53: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-09:06:53: Session state is not current; resetting FIX.4.4:BROKER1->CLIENT1
+20250916-09:06:53: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-09:07:34: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:52583
+20250916-09:07:34: Acceptor heartbeat set to 30 seconds
+20250916-09:07:35: Received logon
+20250916-09:07:35: Responding to Logon request
+20250916-09:30:47: Disconnecting: Socket exception (/192.168.0.42:52583): java.net.SocketException: Connection reset
+20250916-09:30:55: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53206
+20250916-09:30:55: Acceptor heartbeat set to 30 seconds
+20250916-09:30:55: Received logon
+20250916-09:30:55: Responding to Logon request
+20250916-09:51:44: Initiated logout request
+20250916-09:51:44: Received logout response
+20250916-09:51:44: Disconnecting: Received logout response
+20250916-09:51:52: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-09:51:52: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-09:51:55: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53388
+20250916-09:51:55: Acceptor heartbeat set to 30 seconds
+20250916-09:51:55: Received logon
+20250916-09:51:55: Responding to Logon request
+20250916-09:52:10: Disconnecting: Socket exception (/192.168.0.42:53388): java.net.SocketException: Connection reset
+20250916-09:52:17: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53393
+20250916-09:52:17: Acceptor heartbeat set to 30 seconds
+20250916-09:52:17: Received logon
+20250916-09:52:17: Responding to Logon request
+20250916-10:04:31: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63297 since session is already established from /192.168.0.42:53393
+20250916-10:04:36: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63299 since session is already established from /192.168.0.42:53393
+20250916-10:04:41: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63300 since session is already established from /192.168.0.42:53393
+20250916-10:04:47: Disconnecting: Socket exception (/192.168.0.42:53393): java.net.SocketException: Connection reset
+20250916-10:04:48: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.41:63305
+20250916-10:04:48: Acceptor heartbeat set to 30 seconds
+20250916-10:04:48: quickfix.SessionException MsgSeqNum too low, expecting 126 but received 4
+20250916-10:04:48: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 126 but received 4
+20250916-10:04:52: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.41:63306
+20250916-10:04:52: Acceptor heartbeat set to 30 seconds
+20250916-10:04:52: quickfix.SessionException MsgSeqNum too low, expecting 126 but received 6
+20250916-10:04:52: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 126 but received 6
+20250916-10:04:55: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53476
+20250916-10:04:55: Acceptor heartbeat set to 30 seconds
+20250916-10:04:55: Received logon
+20250916-10:04:55: Responding to Logon request
+20250916-10:04:55: Received ResendRequest FROM: 127 TO: infinity
+20250916-10:04:55: Sent SequenceReset TO: 130
+20250916-10:04:57: Initiated logout request
+20250916-10:04:57: Received logout response
+20250916-10:04:57: Disconnecting: Received logout response
+20250916-10:05:06: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:05:06: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-10:05:07: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53481
+20250916-10:05:07: Acceptor heartbeat set to 30 seconds
+20250916-10:05:07: Received logon
+20250916-10:05:07: Responding to Logon request
+20250916-10:05:07: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63310 since session is already established from /192.168.0.42:53481
+20250916-10:05:12: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63311 since session is already established from /192.168.0.42:53481
+20250916-10:05:17: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63312 since session is already established from /192.168.0.42:53481
+20250916-10:05:22: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63313 since session is already established from /192.168.0.42:53481
+20250916-10:05:27: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63314 since session is already established from /192.168.0.42:53481
+20250916-10:05:32: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63315 since session is already established from /192.168.0.42:53481
+20250916-10:05:37: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.41:63317 since session is already established from /192.168.0.42:53481
+20250916-10:08:10: Initiated logout request
+20250916-10:08:10: Received logout response
+20250916-10:08:10: Disconnecting: Received logout response
+20250916-10:08:18: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:08:18: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-10:08:21: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53527
+20250916-10:08:21: Acceptor heartbeat set to 30 seconds
+20250916-10:08:21: Received logon
+20250916-10:08:21: Responding to Logon request
+20250916-10:29:35: Initiated logout request
+20250916-10:29:35: Received logout response
+20250916-10:29:35: Disconnecting: Received logout response
+20250916-10:29:43: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:29:43: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-10:29:46: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53709
+20250916-10:29:46: Acceptor heartbeat set to 30 seconds
+20250916-10:29:46: Received logon
+20250916-10:29:46: Responding to Logon request
+20250916-10:32:38: Disconnecting: Socket exception (/192.168.0.42:53709): java.net.SocketException: Connection reset
+20250916-10:32:48: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53754
+20250916-10:32:48: Acceptor heartbeat set to 30 seconds
+20250916-10:32:48: Received logon
+20250916-10:32:48: Responding to Logon request
+20250916-10:38:34: Disconnecting: Socket exception (/192.168.0.42:53754): java.net.SocketException: Connection reset
+20250916-10:38:40: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53827
+20250916-10:38:40: Acceptor heartbeat set to 30 seconds
+20250916-10:38:40: Received logon
+20250916-10:38:40: Responding to Logon request
+20250916-10:39:41: Disconnecting: Socket exception (/192.168.0.42:53827): java.net.SocketException: Connection reset
+20250916-10:39:48: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53849
+20250916-10:39:48: Acceptor heartbeat set to 30 seconds
+20250916-10:39:48: Received logon
+20250916-10:39:48: Responding to Logon request
+20250916-10:41:01: Disconnecting: Socket exception (/192.168.0.42:53849): java.net.SocketException: Connection reset
+20250916-10:45:11: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-10:45:11: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-10:47:16: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:53918
+20250916-10:47:16: Acceptor heartbeat set to 30 seconds
+20250916-10:47:16: Received logon
+20250916-10:47:16: Responding to Logon request
+20250916-10:55:49: Disconnecting: Socket exception (/192.168.0.42:53918): java.net.SocketException: Connection reset
+20250916-10:58:44: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54032
+20250916-10:58:44: Acceptor heartbeat set to 30 seconds
+20250916-10:58:44: Received logon
+20250916-10:58:44: Responding to Logon request
+20250916-11:01:43: Initiated logout request
+20250916-11:01:43: Received logout response
+20250916-11:01:43: Disconnecting: Received logout response
+20250916-11:01:52: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:01:52: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-11:01:54: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54063
+20250916-11:01:54: Acceptor heartbeat set to 30 seconds
+20250916-11:01:54: Received logon
+20250916-11:01:54: Responding to Logon request
+20250916-11:02:03: Disconnecting: Socket exception (/192.168.0.42:54063): java.net.SocketException: Connection reset
+20250916-11:02:10: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54067
+20250916-11:02:10: Acceptor heartbeat set to 30 seconds
+20250916-11:02:10: Received logon
+20250916-11:02:10: Responding to Logon request
+20250916-11:06:02: Disconnecting: Socket exception (/192.168.0.42:54067): java.net.SocketException: Connection reset
+20250916-11:06:13: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:54117
+20250916-11:06:13: Acceptor heartbeat set to 30 seconds
+20250916-11:06:13: Received logon
+20250916-11:06:13: Responding to Logon request
+20250916-11:11:21: Disconnecting: Socket exception (/192.168.0.42:54117): java.net.SocketException: Connection reset
+20250916-11:23:29: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50256
+20250916-11:23:29: Acceptor heartbeat set to 30 seconds
+20250916-11:23:29: quickfix.SessionException MsgSeqNum too low, expecting 264 but received 260
+20250916-11:23:29: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 264 but received 260
+20250916-11:23:34: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50259
+20250916-11:23:34: Acceptor heartbeat set to 30 seconds
+20250916-11:23:34: quickfix.SessionException MsgSeqNum too low, expecting 264 but received 262
+20250916-11:23:34: Disconnecting: Verifying message failed: quickfix.SessionException: MsgSeqNum too low, expecting 264 but received 262
+20250916-11:23:39: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50262
+20250916-11:23:39: Acceptor heartbeat set to 30 seconds
+20250916-11:23:39: Received logon
+20250916-11:23:39: Responding to Logon request
+20250916-11:23:39: Received ResendRequest FROM: 262 TO: infinity
+20250916-11:23:39: Sent SequenceReset TO: 269
+20250916-11:23:50: Disconnecting: Socket exception (/192.168.0.42:50262): java.net.SocketException: Connection reset
+20250916-11:24:00: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:24:00: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-11:24:24: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50290
+20250916-11:24:24: Acceptor heartbeat set to 30 seconds
+20250916-11:24:24: Received logon
+20250916-11:24:24: Responding to Logon request
+20250916-11:25:05: Initiated logout request
+20250916-11:25:05: Received logout response
+20250916-11:25:05: Disconnecting: Received logout response
+20250916-11:25:08: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:25:08: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-11:25:12: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50299
+20250916-11:25:12: Acceptor heartbeat set to 30 seconds
+20250916-11:25:12: Received logon
+20250916-11:25:12: Responding to Logon request
+20250916-11:26:32: Initiated logout request
+20250916-11:26:32: Received logout response
+20250916-11:26:32: Disconnecting: Received logout response
+20250916-11:26:47: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:26:47: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-11:26:49: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50307
+20250916-11:26:49: Acceptor heartbeat set to 30 seconds
+20250916-11:26:49: Received logon
+20250916-11:26:49: Responding to Logon request
+20250916-11:27:49: Initiated logout request
+20250916-11:27:49: Received logout response
+20250916-11:27:49: Disconnecting: Received logout response
+20250916-11:27:52: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:27:52: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-11:27:54: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50317
+20250916-11:27:54: Acceptor heartbeat set to 30 seconds
+20250916-11:27:54: Received logon
+20250916-11:27:54: Responding to Logon request
+20250916-11:28:37: Initiated logout request
+20250916-11:28:37: Received logout response
+20250916-11:28:37: Disconnecting: Received logout response
+20250916-11:28:41: Session FIX.4.4:BROKER1->CLIENT1 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250916-11:28:41: Created session: FIX.4.4:BROKER1->CLIENT1
+20250916-11:28:43: Accepting session FIX.4.4:BROKER1->CLIENT1 from /192.168.0.42:50324
+20250916-11:28:43: Acceptor heartbeat set to 30 seconds
+20250916-11:28:43: Received logon
+20250916-11:28:43: Responding to Logon request
+20250916-11:30:07: Disconnecting: Socket exception (/192.168.0.42:50324): java.net.SocketException: Connection reset

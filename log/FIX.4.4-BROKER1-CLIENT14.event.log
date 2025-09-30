@@ -1,0 +1,133 @@
+20250910-09:12:19: Session FIX.4.4:BROKER1->CLIENT14 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-09:12:19: Created session: FIX.4.4:BROKER1->CLIENT14
+20250910-09:12:37: Accepting session FIX.4.4:BROKER1->CLIENT14 from /192.168.0.42:50579
+20250910-09:12:37: Acceptor heartbeat set to 30 seconds
+20250910-09:12:37: Received logon
+20250910-09:12:37: Responding to Logon request
+20250910-09:12:41: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50582 since session is already established from /192.168.0.42:50579
+20250910-09:12:46: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50585 since session is already established from /192.168.0.42:50579
+20250910-09:12:51: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50587 since session is already established from /192.168.0.42:50579
+20250910-09:12:56: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50588 since session is already established from /192.168.0.42:50579
+20250910-09:13:01: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50589 since session is already established from /192.168.0.42:50579
+20250910-09:13:06: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50590 since session is already established from /192.168.0.42:50579
+20250910-09:13:11: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50593 since session is already established from /192.168.0.42:50579
+20250910-09:13:16: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50594 since session is already established from /192.168.0.42:50579
+20250910-09:13:21: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50595 since session is already established from /192.168.0.42:50579
+20250910-09:13:26: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50596 since session is already established from /192.168.0.42:50579
+20250910-09:13:31: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50597 since session is already established from /192.168.0.42:50579
+20250910-09:13:36: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50598 since session is already established from /192.168.0.42:50579
+20250910-09:13:41: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50599 since session is already established from /192.168.0.42:50579
+20250910-09:13:46: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50606 since session is already established from /192.168.0.42:50579
+20250910-09:13:51: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50609 since session is already established from /192.168.0.42:50579
+20250910-09:13:56: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50610 since session is already established from /192.168.0.42:50579
+20250910-09:14:01: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50612 since session is already established from /192.168.0.42:50579
+20250910-09:14:07: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50614 since session is already established from /192.168.0.42:50579
+20250910-09:14:12: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50616 since session is already established from /192.168.0.42:50579
+20250910-09:14:12: Disconnecting: Socket exception (/192.168.0.42:50579): java.net.SocketException: Connection reset
+20250910-09:14:17: Accepting session FIX.4.4:BROKER1->CLIENT14 from /192.168.0.42:50617
+20250910-09:14:17: Acceptor heartbeat set to 30 seconds
+20250910-09:14:17: Received logon
+20250910-09:14:17: Responding to Logon request
+20250910-09:14:17: MsgSeqNum too high, expecting 5 but received 22: 8=FIX.4.49=7135=A34=2249=CLIENT1452=20250910-09:14:17.97556=BROKER198=0108=3010=089
+20250910-09:14:17: Enqueued at pos 22: 8=FIX.4.49=7135=A34=2249=CLIENT1452=20250910-09:14:17.97556=BROKER198=0108=3010=089
+20250910-09:14:17: Sent ResendRequest FROM: 5 TO: infinity
+20250910-09:14:17: Enqueued at pos 23: 8=FIX.4.49=6835=234=2349=CLIENT1452=20250910-09:14:18.00156=BROKER17=116=010=160
+20250910-09:14:17: Received ResendRequest FROM: 1 TO: infinity
+20250910-09:14:17: Sent SequenceReset TO: 2
+20250910-09:14:17: Resending message: 2
+20250910-09:14:17: Sent SequenceReset TO: 7
+20250910-09:14:17: Received SequenceReset FROM: 5 TO: 16
+20250910-09:14:17: Received SequenceReset FROM: 17 TO: 19
+20250910-09:14:17: Received SequenceReset FROM: 20 TO: 24
+20250910-09:14:47: ResendRequest for messages FROM 5 TO 21 has been satisfied.
+20250910-09:15:01: Session FIX.4.4:BROKER1->CLIENT14 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250910-09:15:01: Created session: FIX.4.4:BROKER1->CLIENT14
+20250910-09:15:47: Accepting session FIX.4.4:BROKER1->CLIENT14 from /192.168.0.42:50650
+20250910-09:15:47: Acceptor heartbeat set to 30 seconds
+20250910-09:15:47: Received logon
+20250910-09:15:47: Responding to Logon request
+20250910-09:15:55: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50658 since session is already established from /192.168.0.42:50650
+20250910-09:16:00: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50670 since session is already established from /192.168.0.42:50650
+20250910-09:16:05: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50671 since session is already established from /192.168.0.42:50650
+20250910-09:16:10: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50674 since session is already established from /192.168.0.42:50650
+20250910-09:16:15: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50676 since session is already established from /192.168.0.42:50650
+20250910-09:16:20: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50679 since session is already established from /192.168.0.42:50650
+20250910-09:16:25: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50683 since session is already established from /192.168.0.42:50650
+20250910-09:16:30: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50684 since session is already established from /192.168.0.42:50650
+20250910-09:16:35: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50685 since session is already established from /192.168.0.42:50650
+20250910-09:16:40: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50686 since session is already established from /192.168.0.42:50650
+20250910-09:16:45: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50688 since session is already established from /192.168.0.42:50650
+20250910-09:16:50: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50689 since session is already established from /192.168.0.42:50650
+20250910-09:16:55: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50691 since session is already established from /192.168.0.42:50650
+20250910-09:17:00: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50692 since session is already established from /192.168.0.42:50650
+20250910-09:17:05: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50693 since session is already established from /192.168.0.42:50650
+20250910-09:17:10: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50694 since session is already established from /192.168.0.42:50650
+20250910-09:17:15: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50698 since session is already established from /192.168.0.42:50650
+20250910-09:17:20: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50699 since session is already established from /192.168.0.42:50650
+20250910-09:17:25: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50700 since session is already established from /192.168.0.42:50650
+20250910-09:17:30: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50702 since session is already established from /192.168.0.42:50650
+20250910-09:17:35: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50703 since session is already established from /192.168.0.42:50650
+20250910-09:17:41: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50704 since session is already established from /192.168.0.42:50650
+20250910-09:17:46: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50705 since session is already established from /192.168.0.42:50650
+20250910-09:17:51: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50707 since session is already established from /192.168.0.42:50650
+20250910-09:17:56: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50709 since session is already established from /192.168.0.42:50650
+20250910-09:18:01: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50710 since session is already established from /192.168.0.42:50650
+20250910-09:18:06: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50711 since session is already established from /192.168.0.42:50650
+20250910-09:18:11: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50712 since session is already established from /192.168.0.42:50650
+20250910-09:18:16: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50719 since session is already established from /192.168.0.42:50650
+20250910-09:18:21: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50720 since session is already established from /192.168.0.42:50650
+20250910-09:18:26: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50721 since session is already established from /192.168.0.42:50650
+20250910-09:18:31: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50722 since session is already established from /192.168.0.42:50650
+20250910-09:18:36: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50723 since session is already established from /192.168.0.42:50650
+20250910-09:18:41: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50724 since session is already established from /192.168.0.42:50650
+20250910-09:18:46: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50725 since session is already established from /192.168.0.42:50650
+20250910-09:18:51: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50727 since session is already established from /192.168.0.42:50650
+20250910-09:18:56: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50728 since session is already established from /192.168.0.42:50650
+20250910-09:19:01: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50729 since session is already established from /192.168.0.42:50650
+20250910-09:19:06: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50730 since session is already established from /192.168.0.42:50650
+20250910-09:19:11: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50737 since session is already established from /192.168.0.42:50650
+20250910-09:19:16: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:50743 since session is already established from /192.168.0.42:50650
+20250910-09:19:22: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51350 since session is already established from /192.168.0.42:50650
+20250910-09:19:27: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51357 since session is already established from /192.168.0.42:50650
+20250910-09:19:32: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51359 since session is already established from /192.168.0.42:50650
+20250910-09:19:37: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51360 since session is already established from /192.168.0.42:50650
+20250910-09:19:42: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51362 since session is already established from /192.168.0.42:50650
+20250910-09:19:47: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51364 since session is already established from /192.168.0.42:50650
+20250910-09:19:51: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51367 since session is already established from /192.168.0.42:50650
+20250910-09:19:58: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51371 since session is already established from /192.168.0.42:50650
+20250910-09:20:03: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51374 since session is already established from /192.168.0.42:50650
+20250910-09:20:09: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51376 since session is already established from /192.168.0.42:50650
+20250910-09:20:14: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51384 since session is already established from /192.168.0.42:50650
+20250910-09:20:19: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51385 since session is already established from /192.168.0.42:50650
+20250910-09:20:25: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51389 since session is already established from /192.168.0.42:50650
+20250910-09:20:30: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51391 since session is already established from /192.168.0.42:50650
+20250910-09:20:36: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51393 since session is already established from /192.168.0.42:50650
+20250910-09:20:42: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51394 since session is already established from /192.168.0.42:50650
+20250910-09:20:47: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51396 since session is already established from /192.168.0.42:50650
+20250910-09:20:52: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51400 since session is already established from /192.168.0.42:50650
+20250910-09:20:58: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51412 since session is already established from /192.168.0.42:50650
+20250910-09:21:03: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51415 since session is already established from /192.168.0.42:50650
+20250910-09:21:08: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51416 since session is already established from /192.168.0.42:50650
+20250910-09:21:13: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51420 since session is already established from /192.168.0.42:50650
+20250910-09:21:18: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51424 since session is already established from /192.168.0.42:50650
+20250910-09:21:23: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51425 since session is already established from /192.168.0.42:50650
+20250910-09:21:28: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51427 since session is already established from /192.168.0.42:50650
+20250910-09:21:33: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51429 since session is already established from /192.168.0.42:50650
+20250910-09:21:38: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51430 since session is already established from /192.168.0.42:50650
+20250910-09:21:43: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51432 since session is already established from /192.168.0.42:50650
+20250910-09:21:48: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51441 since session is already established from /192.168.0.42:50650
+20250910-09:21:53: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51443 since session is already established from /192.168.0.42:50650
+20250910-09:21:58: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51444 since session is already established from /192.168.0.42:50650
+20250910-09:22:03: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51445 since session is already established from /192.168.0.42:50650
+20250910-09:22:08: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51447 since session is already established from /192.168.0.42:50650
+20250910-09:22:13: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51450 since session is already established from /192.168.0.42:50650
+20250910-09:22:18: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51451 since session is already established from /192.168.0.42:50650
+20250910-09:22:23: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51453 since session is already established from /192.168.0.42:50650
+20250910-09:22:28: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51457 since session is already established from /192.168.0.42:50650
+20250910-09:22:33: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51460 since session is already established from /192.168.0.42:50650
+20250910-09:22:38: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51461 since session is already established from /192.168.0.42:50650
+20250910-09:22:43: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51462 since session is already established from /192.168.0.42:50650
+20250910-09:22:48: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51463 since session is already established from /192.168.0.42:50650
+20250910-09:22:54: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51465 since session is already established from /192.168.0.42:50650
+20250910-09:22:59: Multiple logons/connections for this session are not allowed. Closing connection from /192.168.0.42:51467 since session is already established from /192.168.0.42:50650
+20250910-09:55:47: Disconnecting: Socket exception (/192.168.0.42:50650): java.net.SocketException: Connection reset

@@ -1,0 +1,25 @@
+20250911-09:39:18: Session FIX.4.4:BROKER1->CLIENT32 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:39:18: Created session: FIX.4.4:BROKER1->CLIENT32
+20250911-09:39:26: Accepting session FIX.4.4:BROKER1->CLIENT32 from /192.168.0.42:50603
+20250911-09:39:26: Acceptor heartbeat set to 30 seconds
+20250911-09:39:26: Received logon
+20250911-09:39:26: Responding to Logon request
+20250911-09:42:13: Initiated logout request
+20250911-09:42:13: Received logout response
+20250911-09:42:13: Disconnecting: Received logout response
+20250911-09:42:17: Session FIX.4.4:BROKER1->CLIENT32 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:42:17: Created session: FIX.4.4:BROKER1->CLIENT32
+20250911-09:42:19: Accepting session FIX.4.4:BROKER1->CLIENT32 from /192.168.0.42:50625
+20250911-09:42:19: Acceptor heartbeat set to 30 seconds
+20250911-09:42:19: Received logon
+20250911-09:42:19: Responding to Logon request
+20250911-09:46:51: Initiated logout request
+20250911-09:46:51: Received logout response
+20250911-09:46:51: Disconnecting: Received logout response
+20250911-09:46:55: Session FIX.4.4:BROKER1->CLIENT32 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:46:55: Created session: FIX.4.4:BROKER1->CLIENT32
+20250911-09:46:58: Accepting session FIX.4.4:BROKER1->CLIENT32 from /192.168.0.42:50667
+20250911-09:46:58: Acceptor heartbeat set to 30 seconds
+20250911-09:46:58: Received logon
+20250911-09:46:58: Responding to Logon request
+20250911-09:47:08: Disconnecting: Socket exception (/192.168.0.42:50667): java.net.SocketException: Connection reset

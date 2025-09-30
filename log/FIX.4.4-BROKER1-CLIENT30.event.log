@@ -1,0 +1,9 @@
+20250911-09:37:26: Session FIX.4.4:BROKER1->CLIENT30 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250911-09:37:26: Created session: FIX.4.4:BROKER1->CLIENT30
+20250911-09:37:36: Accepting session FIX.4.4:BROKER1->CLIENT30 from /192.168.0.42:50582
+20250911-09:37:36: Acceptor heartbeat set to 30 seconds
+20250911-09:37:36: Received logon
+20250911-09:37:36: Responding to Logon request
+20250911-09:38:52: Initiated logout request
+20250911-09:38:52: Received logout response
+20250911-09:38:52: Disconnecting: Received logout response

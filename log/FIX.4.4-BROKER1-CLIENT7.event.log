@@ -1,0 +1,13 @@
+20250908-11:36:33: Session FIX.4.4:BROKER1->CLIENT7 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-11:36:33: Created session: FIX.4.4:BROKER1->CLIENT7
+20250908-11:36:40: Accepting session FIX.4.4:BROKER1->CLIENT7 from /192.168.0.39:52268
+20250908-11:36:40: Acceptor heartbeat set to 30 seconds
+20250908-11:36:40: Received logon
+20250908-11:36:40: Responding to Logon request
+20250908-11:42:29: Session FIX.4.4:BROKER1->CLIENT7 schedule is daily, 00:00:00-UTC - 23:59:59-UTC
+20250908-11:42:29: Created session: FIX.4.4:BROKER1->CLIENT7
+20250908-11:42:30: Accepting session FIX.4.4:BROKER1->CLIENT7 from /192.168.0.39:52341
+20250908-11:42:30: Acceptor heartbeat set to 30 seconds
+20250908-11:42:30: Received logon
+20250908-11:42:30: Responding to Logon request
+20250908-11:43:10: Disconnecting: Socket exception (/192.168.0.39:52341): java.net.SocketException: Connection reset
